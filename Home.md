@@ -5,6 +5,8 @@ Powodzenia!
 
 ## Literatura
 [Książka do podstaw programowania - pdf](http://c-sharp.ue.katowice.pl/)<br>
+[Bezpośredni link do ww. książki - pdf](http://c-sharp.ue.katowice.pl/ksiazka/c_sharp_wer2_0.pdf)<br>
+
 [Dokumentacja techniczna strona microsoftu](https://docs.microsoft.com/pl-pl/documentation/)
 
 ## Link do teamsów
